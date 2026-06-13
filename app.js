@@ -140,6 +140,7 @@ function setActive(r){document.querySelectorAll('.nav-links a').forEach(a=>a.cla
 function render(html,active){
   const old=app.querySelector('.page');
   const go=()=>{
+    hideTip();
     app.innerHTML='<div class="page">'+html+'</div>';
     const pg=app.querySelector('.page');
     requestAnimationFrame(()=>requestAnimationFrame(()=>pg.classList.add('in')));
@@ -506,3 +507,4 @@ document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',(
 
 /* boot */
 route();
+
