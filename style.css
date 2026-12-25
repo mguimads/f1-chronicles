@@ -1,4 +1,4 @@
-:root{--bg:#121314;--bg2:#191b1c;--line:#2b2e30;--ink:#efece4;--mid:#b3afa4;--low:#87847b;--hot:#ff6a3d;
+:root{--bg:#121314;--bg2:#191b1c;--line:#2b2e30;--ink:#efece4;--mid:#b3afa4;--low:#9a978d;--hot:#ff6a3d;
 --p1:#e9c351;--p2:#c9ced2;--p3:#c98d5e;--pt:#2f5a49;--np:#33373a;--out:#532f33;--dq:#25272a;--fl:#a583ff;
 --d:'Barlow Condensed','Arial Narrow',sans-serif;--b:Barlow,system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}
